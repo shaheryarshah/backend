@@ -1,0 +1,9 @@
+# Railway configuration file
+
+[build]
+builder = "heroku/buildpacks:20"
+
+[deploy]
+numReplicas = 1
+restartPolicyType = "Always"
+pruneDevBranches = true
